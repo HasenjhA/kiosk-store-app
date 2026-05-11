@@ -1,0 +1,25 @@
+# kiosk-store-app
+# 📱 KIOSK Store App (Glide + GitHub)
+
+This repository contains the JSON configuration for the KIOSK Store App.
+
+## Structure
+- `schema/` → Data tables & relations
+- `screens/` → UI navigation flow
+- `styles/` → Conditional styling rules
+- `config/` → Unified master config
+
+## Usage
+1. Import `schema/kiosk_schema.json` into Glide (Data → Import JSON Schema).
+2. Import `screens/kiosk_screens.json` into Glide (Layout → Import Screen Config).
+3. Import `styles/kiosk_styles.json` into Glide (Styling → Import Rules).
+4. Or simply use `config/kiosk_master_config.json` to import everything at once.
+
+## Roles
+- **Customer** → Shopping, cart, checkout, orders, support.
+- **Admin** → Product management, deals management, support tickets.
+
+## Deployment
+- Connect Stripe/PayPal for payments.
+- Enable Google Maps API for delivery tracking.
+- Publish via Glide → Custom domain.  
